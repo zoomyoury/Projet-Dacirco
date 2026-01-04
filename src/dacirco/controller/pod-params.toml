@@ -1,0 +1,7 @@
+[default]
+image = "gitlab-df-registry.imt-atlantique.fr/pcloud/dacirco-cr/dacirco:latest"
+cpu_request = "1"
+memory_request = "1.4Gi"
+cpu_limit = "4"
+memory_limit = "4Gi"
+node_selector = ""

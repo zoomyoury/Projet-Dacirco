@@ -1,0 +1,13 @@
+[default]
+image = "dacirco"
+flavor = "m1.small"
+key = "mykey"
+security_group = "ssh"
+network = "external"
+
+[test]
+image = "dacirco"
+flavor = "s10.medium"
+key = "mykey"
+security_group = "ssh"
+network = "external"
